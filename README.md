@@ -98,7 +98,7 @@ even offline. No RetroArch knowledge needed.
 | 🪟 | **Windows** x64 | `retrogc-launcher.exe` | Standalone, self-contained build |
 | 🐧 | **Linux** x64 | `retrogc-launcher` | Standalone, self-contained build |
 | 🔲 | **MiSTer FPGA** | [`retrogc-mister`](https://github.com/retrogc/retrogc-launcher-mister) or `retrogc.sh` | The launcher screen on your TV (✨ new), or a silent background script |
-| 🟦 | **Recalbox** | `retrogc.sh` | Background script, games start through Recalbox (🧪 new) |
+| 🟦 | **Recalbox** | [`retrogc-recalbox`](https://github.com/retrogc/retrogc-launcher-mister) or `retrogc.sh` | The launcher screen instead of EmulationStation (🧪 new), or a background script |
 
 > [!NOTE]
 > The card format is **identical** everywhere. Each `.rgc` file carries a `retroarch` section
@@ -227,6 +227,36 @@ Running the script **toggles** the background watcher:
 
 > [!NOTE]
 > 🧪 Recalbox support is new: please report what works (and what doesn't) on your board.
+
+Two flavours, like on the MiSTer:
+
+| | Flavour | What you get |
+|:-:|---|---|
+| 📺 | **Launcher screen** ([`retrogc-launcher-mister`](https://github.com/retrogc/retrogc-launcher-mister), 🧪 new) | Replaces EmulationStation: cover, details, press **A** to play. |
+| 📜 | **Script only** (`retrogc.sh`) | EmulationStation stays; inserting a card closes it and starts the game. |
+
+#### 📺 Launcher screen (`retrogc-recalbox`)
+
+The same screen as on the MiSTer, on Recalbox 10 (PC x86_64, Raspberry Pi 4/5 and Raspberry Pi 3 /
+Zero 2), on HDMI or CRT. Games start through Recalbox's own launcher, your pads use the buttons you
+set in EmulationStation, and **START EMULATIONSTATION** in its settings brings EmulationStation back.
+
+1. **Download** `retrogc-launcher-recalbox.zip` from the
+   [**latest release**](https://github.com/retrogc/retrogc-launcher-mister/releases/latest).
+2. **Unzip** it in the Recalbox share (`\\RECALBOX\share`, or `/recalbox/share` over SSH): it
+   holds `system/retrogc/` with the launcher for each board and `retrogc_ui.sh`.
+3. **Enable** it over SSH (user `root`, password `recalboxroot`):
+   ```bash
+   bash /recalbox/share/system/retrogc/retrogc_ui.sh --enable
+   ```
+
+It starts now and at every boot instead of EmulationStation. `--disable` brings EmulationStation back.
+If the script-only launcher is enabled, disable it first.
+
+📖 Controls, settings and how it works: the
+[retrogc-launcher-mister README](https://github.com/retrogc/retrogc-launcher-mister#recalbox).
+
+#### 📜 Script only (`retrogc.sh`)
 
 1. **Download** [`retrogc.sh`](https://raw.githubusercontent.com/retrogc/retrogc-launcher/refs/heads/main/Platforms/Recalbox/retrogc.sh).
 2. **Copy** it to `/recalbox/share/system/retrogc/retrogc.sh`, over the network share

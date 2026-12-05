@@ -97,8 +97,8 @@ even offline. No RetroArch knowledge needed.
 |:-:|---|---|---|
 | 🪟 | **Windows** x64 | `retrogc-launcher.exe` | Standalone, self-contained build |
 | 🐧 | **Linux** x64 | `retrogc-launcher` | Standalone, self-contained build |
-| 🔲 | **MiSTer FPGA** | [`retrogc-mister`](https://github.com/retrogc/retrogc-launcher-mister) or `retrogc.sh` | The launcher screen on your TV (✨ new), or a silent background script |
-| 🟦 | **Recalbox** | [`retrogc-recalbox`](https://github.com/retrogc/retrogc-launcher-mister) or `retrogc.sh` | The launcher screen instead of EmulationStation (🧪 new), or a background script |
+| 🔲 | **MiSTer FPGA** | [`retrogc-mister`](https://github.com/retrogc/retrogc-launcher-other) or `retrogc.sh` | The launcher screen on your TV (✨ new), or a silent background script |
+| 🟦 | **Recalbox** | [`retrogc-recalbox`](https://github.com/retrogc/retrogc-launcher-other) or `retrogc.sh` | The launcher screen instead of EmulationStation (🧪 new), or a background script |
 
 > [!NOTE]
 > The card format is **identical** everywhere. Each `.rgc` file carries a `retroarch` section
@@ -170,7 +170,7 @@ Two flavours, same cards. Pick one (only one can be ON at a time):
 
 | | Flavour | What you get |
 |:-:|---|---|
-| 📺 | **Launcher screen** ([`retrogc-launcher-mister`](https://github.com/retrogc/retrogc-launcher-mister), ✨ new) | This launcher's screen, on the MiSTer: cover, details, press **A** to play. |
+| 📺 | **Launcher screen** ([`retrogc-launcher-other`](https://github.com/retrogc/retrogc-launcher-other), ✨ new) | This launcher's screen, on the MiSTer: cover, details, press **A** to play. |
 | 📜 | **Script only** (`retrogc.sh`) | No screen at all: insert a card and the core loads straight away. |
 
 <div align="center">
@@ -195,14 +195,14 @@ core to replace, the MiSTer menu stays one button away):
 Install:
 
 1. **Download** `retrogc-launcher-mister.zip` from the
-   [**latest retrogc-launcher-mister release**](https://github.com/retrogc/retrogc-launcher-mister/releases/latest).
+   [**latest retrogc-launcher-other release**](https://github.com/retrogc/retrogc-launcher-other/releases/latest).
 2. **Unzip** it at the root of the MiSTer SD card (`/media/fat`): it holds `retrogc/retrogc-mister`
    and the `Scripts/retrogc_ui.sh` + `retrogc_ui_show.sh` scripts.
 3. **Run** *Main menu → Scripts → retrogc_ui.sh*. The launcher shows when the script window
    closes, and on every boot after that. Run it again to turn it OFF.
 
 📖 Controls, settings and how it works: the
-[retrogc-launcher-mister README](https://github.com/retrogc/retrogc-launcher-mister#readme).
+[retrogc-launcher-other README](https://github.com/retrogc/retrogc-launcher-other#readme).
 
 #### 📜 Script only (`retrogc.sh`)
 
@@ -232,7 +232,7 @@ Two flavours, like on the MiSTer:
 
 | | Flavour | What you get |
 |:-:|---|---|
-| 📺 | **Launcher screen** ([`retrogc-launcher-mister`](https://github.com/retrogc/retrogc-launcher-mister), 🧪 new) | Replaces EmulationStation: cover, details, press **A** to play. |
+| 📺 | **Launcher screen** ([`retrogc-launcher-other`](https://github.com/retrogc/retrogc-launcher-other), 🧪 new) | Replaces EmulationStation: cover, details, press **A** to play. |
 | 📜 | **Script only** (`retrogc.sh`) | EmulationStation stays; inserting a card closes it and starts the game. |
 
 #### 📺 Launcher screen (`retrogc-recalbox`)
@@ -242,7 +242,7 @@ Zero 2), on HDMI or CRT. Games start through Recalbox's own launcher, your pads 
 set in EmulationStation, and **START EMULATIONSTATION** in its settings brings EmulationStation back.
 
 1. **Download** `retrogc-launcher-recalbox.zip` from the
-   [**latest release**](https://github.com/retrogc/retrogc-launcher-mister/releases/latest).
+   [**latest release**](https://github.com/retrogc/retrogc-launcher-other/releases/latest).
 2. **Unzip** it in the Recalbox share (`\\RECALBOX\share`, or `/recalbox/share` over SSH): it
    holds `system/retrogc/` with the launcher for each board and `retrogc_ui.sh`.
 3. **Enable** it over SSH (user `root`, password `recalboxroot`):
@@ -254,7 +254,7 @@ It starts now and at every boot instead of EmulationStation. `--disable` brings 
 If the script-only launcher is enabled, disable it first.
 
 📖 Controls, settings and how it works: the
-[retrogc-launcher-mister README](https://github.com/retrogc/retrogc-launcher-mister#recalbox).
+[retrogc-launcher-other README](https://github.com/retrogc/retrogc-launcher-other#recalbox).
 
 #### 📜 Script only (`retrogc.sh`)
 

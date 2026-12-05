@@ -6,7 +6,7 @@ starts, remove it and you are back in EmulationStation.
 
 Want a launcher screen (cover, details, press A to play) instead of
 EmulationStation? See retrogc-launcher-recalbox.zip in the releases of
-https://github.com/retrogc/retrogc-launcher-mister
+https://github.com/retrogc/retrogc-launcher-other
 
 Install (over SSH, user root, password recalboxroot)
 ----------------------------------------------------

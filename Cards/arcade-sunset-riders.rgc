@@ -1,10 +1,10 @@
 {
   "name": "Sunset Riders",
-  "description": "Sunset Riders is a side-scrolling shoot 'em up for up to four players set in the American Wild West. Four bounty hunters, Steve, Billy, Bob and Cormano, ride out to collect the rewards on the West's most wanted outlaws, from gunslinging bandits to dynamite-throwing desperadoes, before a final showdown with the ruthless Sir Richard Rose. Players shoot in eight directions, slide under bullets, jump between rooftops, ride horses alongside a stampede and leap onto moving trains. Packed with humor, voice samples and memorable duels against each boss, it is one of Konami's best-loved arcade games.",
-  "platform": "KONAMI",
+  "description": "Sunset Riders is a horizontally-scrolling platform shoot-em-up for up to four players set in America's Wild West. Four sharpshooter bounty hunters (Steve, Billy, Bob and Cormano) set out to claim the bounties for killing the most wanted outlaws in the West, before a final showdown against the infamous Sir Richard de la Rose.\r\n\r\nThe action takes place both on foot and on horseback, with play sometimes broken up with a wild west pursuit; such as having to run along the backs of a herd of fleeing Buffalo. Each level ends with players entering a one-on-one battle against one of the wanted men they have been pursuing. \r\n\r\nPower-ups and bonus items can be obtained by entering saloons or defeating certain sack-carrying bandits. The power-ups comes in the form of either a golden sheriff badge (that gives the player's weapon auto-fire) or a silver badge that gives the player a second gun (making it possible to shoot in two directions simultaneously). Both power-ups can be equipped at the same time. \r\n\r\nOther weapons that can be used by players include sticks of dynamite carried by female bandits that can be thrown back at the enemy before they explode and a mounted Gatling gun available only in the last stage. \r\n\r\nA bonus mini-game appears at the end of Stages 2 and 5 in which players must shoot at enemies from a first-person perspective before the timer runs out.\r\n\r\nSunset Riders features eight stages of play.",
+  "platform": "Konami Classics",
   "year": "1991",
   "developer": "Konami",
-  "genre": "Run and gun",
+  "genre": "Shooter",
   "players": "1-4",
   "image": "ssriders.png",
   "retroarch": {
@@ -23,4 +23,3 @@
     ]
   }
 }
-

@@ -1,0 +1,27 @@
+{
+  "name": "Super Mario Bros. 3",
+  "description": "Bowser is back, and along with the Bowser kids, he's out to spoil Mario's day once again. \n\nThis time, along with nabbing the Princess, the Bowser crew have also taken the magic wands from the Kings of each land and turned them into creatures.\nIt's up to Mario and Luigi to get back the magic wands, defeat Bowser, and save the Princess all before the day is done.\n\nOld and new power-ups abound in each level for the Mario Brothers, including the return of the Super Mushroom and Fire Flower, plus the new power-ups including the frog suit, the warp flute, and the most important of all, the leaf, which allows the player to fly and attack enemies with your tail.",
+  "platform": "NES",
+  "year": "1990",
+  "developer": "Nintendo",
+  "genre": "Platform",
+  "players": "1-2",
+  "image": "mario.png",
+  "retroarch": {
+    "version": "1.22.2",
+    "system": "nes",
+    "core": "nestopia",
+    "roms": [
+      "games/nes/Super Mario Bros. 3 (USA) (Rev 1).nes"
+    ]
+  },
+  "misterfpga": {
+    "core": "_Console/NES_20260823.rbf",
+    "roms": [
+      "games/nes/Super Mario Bros. 3 (USA) (Rev 1).nes"
+    ],
+    "delay": "2",
+    "index": "0",
+    "type": "f"
+  }
+}

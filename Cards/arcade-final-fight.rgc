@@ -1,10 +1,10 @@
 {
   "name": "Final Fight",
-  "description": "Metro City is ruled by the Mad Gear gang, and when newly elected mayor Mike Haggar, a former pro wrestler, refuses to cooperate, the gang kidnaps his daughter Jessica. Haggar teams up with Jessica's boyfriend Cody, a skilled street fighter, and Cody's ninja-trained friend Guy to take back the city. Players punch, kick, grab and throw their way through slums, subways and industrial districts, picking up weapons like pipes, katanas and knives, and eating food hidden in barrels to recover health. With huge, detailed sprites, two-player co-op and memorable bosses, Final Fight set the standard for the side-scrolling beat 'em up genre.",
-  "platform": "CPS-1",
+  "description": "Final Fight can be played by up to two players simultaneously, with each player controlling a different character. Before the game begins, the player chooses between the three main characters, Guy, Cody, and Haggar, each with his own fighting style and attributes. Guy is the weakest but has faster attacks, Haggar is the strongest but also the slowest, and Cody has all-round attributes.\n\nFinal Fight consists of six stages or \"rounds\", as well as two bonus rounds. Each round takes place in a different section of Metro City such as the Slums and the Subway, with most rounds featuring more than one level. At the end of each round the player will face a boss character unique to that round.",
+  "platform": "Capcom Play System",
   "year": "1989",
   "developer": "Capcom",
-  "genre": "Beat 'em up",
+  "genre": "Beat'em Up",
   "players": "1-2",
   "image": "ffight.png",
   "retroarch": {

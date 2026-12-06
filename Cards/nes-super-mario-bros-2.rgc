@@ -1,0 +1,27 @@
+{
+  "name": "Super Mario Bros. 2",
+  "description": "One night Mario has a strange dream, where he opens a door to another world filled with even stranger creatures and lands then those in his last adventure against Bowser. Amazingly, the next day, Mario, Luigi, Toad, and the Princess stumble upon a cave, which leads to the world that was in Mario's dream.\n\nSubcon, the land of dreams, is under an evil spell thanks to Wart, so Mario and the gang must save the day. New creatures to defeat and plenty of nasty surprises await.\n\nChoose from the four characters, each differing in speed and jumping ability, and head on through 7 levels each filled with puzzles, bosses, bonus money, the always helpful mushroom, and invincible star, plus bombs and magic potions. \nAfter each level, depending on the coins you collect, you can use them in the bonus game to collect extra lives.",
+  "platform": "NES",
+  "year": "1988",
+  "developer": "Nintendo",
+  "genre": "Platform",
+  "players": "1",
+  "image": "super-mario-bros-2.png",
+  "retroarch": {
+    "version": "1.22.2",
+    "system": "nes",
+    "core": "nestopia",
+    "roms": [
+      "games/nes/Super Mario Bros. 2 (USA) (Rev 1).nes"
+    ]
+  },
+  "misterfpga": {
+    "core": "_Console/NES_20260823.rbf",
+    "roms": [
+      "games/nes/Super Mario Bros. 2 (USA) (Rev 1).nes"
+    ],
+    "delay": "2",
+    "index": "0",
+    "type": "f"
+  }
+}

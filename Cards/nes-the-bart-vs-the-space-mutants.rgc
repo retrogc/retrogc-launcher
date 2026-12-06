@@ -1,12 +1,12 @@
 {
-  "name": "Simpsons, The - Bart vs. the Space Mutants (USA) (Rev 1)",
-  "description": "Only Bart Simpson can see that Springfield is being invaded by Space Mutants, aliens who are taking over people's bodies and collecting everyday objects to build a doomsday weapon. Armed with his trusty spray can, slingshot and other gadgets, Bart sets out across Springfield to ruin their plans, painting purple objects red, collecting hats and balloons and exposing the aliens hiding among the townsfolk. Each level ends with a boss fight against a classic Simpsons villain, and members of Bart's family can help him if he collects enough letters to spell their names. It was the first Simpsons video game released on home consoles.",
+  "name": "The Simpsons : Bart vs. the Space Mutants",
+  "description": "Bart vs. The Space Mutants is a platform game where the player goes into the role of Bart Simpson (from the TV show The Simpsons) and must stop the Space Mutants from invading Springfield.\n\nOn each of the five levels, Bart must collect (or get rid of) the ingredients that the Space Mutants are planning to use to build their machine, such as purple objects or balloons. He also has to collect enough \"proof\" of the aliens existence (brown coins left behind when they are jumped on), so his family members will help him when he meets a boss (characters such as Nelson and Sideshow Bob). This won't be easy since the Space Mutants are \"using\" human bodies as disguise. In order to discover who are the real Space Mutants, Bart must use his X-ray Specs.\n\nThe ways Bart can get rid of those objects sought by the Space Mutants are numerous. For instance, in the first stage, Bart must get rid of purple objects. He can dye them red, cover them, wash them, etc. Some even involve a little puzzle solving, like playing a trick on Moe to make him get out of the bar.\n\nBart also has some coins that can be used in many ways throughout the game, like buying things, getting devices operating, etc. Those coins are essential to solve some puzzles in the game.",
   "platform": "NES",
   "year": "1991",
-  "developer": "Imagineering",
+  "developer": "Imagineer",
   "genre": "Platform",
   "players": "1",
-  "image": "Simpsons, The - Bart vs. the Space Mutants (USA) (Rev 1).jpg",
+  "image": "Simpsons, The - Bart vs. the Space Mutants (USA) (Rev 1).png",
   "retroarch": {
     "version": "1.22.2",
     "system": "nes",
@@ -21,7 +21,7 @@
       "games/nes/Simpsons, The - Bart vs. the Space Mutants (USA) (Rev 1).nes"
     ],
     "delay": "1",
-    "index": "1",
+    "index": "0",
     "type": "f"
   }
 }

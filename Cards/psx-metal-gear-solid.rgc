@@ -1,7 +1,7 @@
 {
   "name": "Metal Gear Solid",
-  "description": "The game's story follows Solid Snake, a former Special Forces operative who is pulled out of retirement by the U.S. government to infiltrate Shadow Moses...",
-  "platform": "PSX",
+  "description": "Renegade special forces unit FOXHOUND has taken over Shadow Moses Island in Alaska's Fox Archipelago - publicly a nuclear weapons disposal facility but in truth a top secret weapons development site and home to Metal Gear REX.\r\n\r\nWith the help of the genetically engineered Next Generation Special Forces, Liquid Snake has seized the facility, taken hostages and hijacked REX, demanding the US Government give them One Billion Dollars and the remains of legendary soldier Big Boss.\r\n\r\nReturning from retirement, former FOXHOUND operative Solid Snake has been tasked with infiltrating the island on a solo mission to free the hostages and stop his former unit before they can launch a nuclear attack.",
+  "platform": "Playstation",
   "year": "1998",
   "image": "metalgear.png",
   "retroarch": {
@@ -9,10 +9,10 @@
     "system": "psx",
     "core": "swanstation",
     "roms": [
-      "games/psx/Metal Gear Solid (USA) (Disc 1).cue",
-      "games/psx/Metal Gear Solid (USA) (Disc 1).bin",
-      "games/psx/Metal Gear Solid (USA) (Disc 2).cue",
-      "games/psx/Metal Gear Solid (USA) (Disc 2).bin"
+      "games/psx/Metal Gear Solid (USA) (Disc 1) (Rev 1).cue",
+      "games/psx/Metal Gear Solid (USA) (Disc 1) (Rev 1).bin",
+      "games/psx/Metal Gear Solid (USA) (Disc 2) (Rev 1).cue",
+      "games/psx/Metal Gear Solid (USA) (Disc 2) (Rev 1).bin"
     ],
     "runtimes": [
       "games/psx/scph5500.bin",
@@ -21,12 +21,12 @@
     ]
   },
   "misterfpga": {
-    "core": "_Console/PSX_20260729.rbf",
+    "core": "_Console/PSX_20260807.rbf",
     "roms": [
-      "games/psx/Metal Gear Solid (USA) (Disc 1).cue",
-      "games/psx/Metal Gear Solid (USA) (Disc 1).bin",
-      "games/psx/Metal Gear Solid (USA) (Disc 2).cue",
-      "games/psx/Metal Gear Solid (USA) (Disc 2).bin"
+      "games/psx/Metal Gear Solid (USA) (Disc 1) (Rev 1).cue",
+      "games/psx/Metal Gear Solid (USA) (Disc 1) (Rev 1).bin",
+      "games/psx/Metal Gear Solid (USA) (Disc 2) (Rev 1).cue",
+      "games/psx/Metal Gear Solid (USA) (Disc 2) (Rev 1).bin"
     ],
     "runtimes": [
       "games/psx/boot.rom",
@@ -36,5 +36,8 @@
     "delay": "1",
     "index": "1",
     "type": "s"
-  }
+  },
+  "developer": "KCEJ",
+  "genre": "Action",
+  "players": "1"
 }

@@ -1,0 +1,27 @@
+{
+  "name": "Sonic The Hedgehog",
+  "description": "Sonic The Hedgehog breaks the limits of traditional video games with speed, style, and wild action. Blast through loops with the Super Sonic Spin Attack, launch through tunnels, and spin through 360-degree mazes. Gravity? Doesn't matter. Standing still? Not an option. This is a rush of speed you won't want to stop.",
+  "platform": "Megadrive",
+  "year": "1991",
+  "developer": "SEGA",
+  "genre": "Platform",
+  "players": "1",
+  "image": "sonic-the-hedgehog.png",
+  "retroarch": {
+    "version": "1.22.2",
+    "system": "megadrive",
+    "core": "genesis_plus_gx",
+    "roms": [
+      "games/megadrive/Sonic The Hedgehog (USA, Europe).md"
+    ]
+  },
+  "misterfpga": {
+    "core": "_Console/MegaDrive_20260603.rbf",
+    "roms": [
+      "games/megadrive/Sonic The Hedgehog (USA, Europe).md"
+    ],
+    "delay": "1",
+    "index": "1",
+    "type": "f"
+  }
+}

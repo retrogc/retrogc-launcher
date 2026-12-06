@@ -1,0 +1,27 @@
+{
+  "name": "The Legend of Zelda : A Link to the Past",
+  "description": "Venture back to Hyrule and an age of magic and heroes. The predecessors of Link and Zelda face monsters on the march when a menacing magician takes over the kingdom. Only you can prevent his evil plot from shattering the land of Hyrule. In your quest, you'll venture into twisting mazes, dungeons, palaces and shadowy forests. Test your mettle with mighty swords and magical weapons. Or heft a boulder and hurl it at your enemies. If the going gets tough, dive into a river - you can swim to escape! Learn the powerful spells, locate magical artifacts and solve the mysteries of the evil magician and the hidden realm of Hyrule.",
+  "platform": "Super Nintendo",
+  "year": "1992",
+  "developer": "Nintendo",
+  "genre": "Role Playing Game",
+  "players": "1",
+  "image": "the-legend-of-zelda-a-link-to-the-past.png",
+  "retroarch": {
+    "version": "1.22.2",
+    "system": "snes",
+    "core": "bsnes",
+    "roms": [
+      "games/snes/Legend of Zelda, The - A Link to the Past (USA).sfc"
+    ]
+  },
+  "misterfpga": {
+    "core": "_Console/SNES_20260823.rbf",
+    "roms": [
+      "games/snes/Legend of Zelda, The - A Link to the Past (USA).sfc"
+    ],
+    "delay": "2",
+    "index": "1",
+    "type": "f"
+  }
+}

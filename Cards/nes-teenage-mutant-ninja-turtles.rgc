@@ -1,0 +1,27 @@
+{
+  "name": "Teenage Mutant Ninja Turtles",
+  "description": "Teenage Mutant Ninja Turtles on NES is an action game in which you control the famous ninja turtles Donatello, Michelangelo, Leonardo, and Raphael. You can switch between them whenever you want to take advantage of each one's weapons and characteristics and thus defeat the evil Shredder.\r\n\r\nGameplay takes place in two perspectives: a top-down view, which lets you run around and explore buildings, sewers and other places. When entering places from the top-down view, the perspective shifts to a side-scrolling view, where most of the battling takes place. In addition to each turtle's main weapon, sub-weapons (such as shuriken) can be acquired, to use at foes - these have a limited use.",
+  "platform": "NES",
+  "year": "1989",
+  "developer": "Konami",
+  "genre": "Platform",
+  "players": "1",
+  "image": "game.png",
+  "retroarch": {
+    "version": "1.22.2",
+    "system": "nes",
+    "core": "nestopia",
+    "roms": [
+      "games/nes/Teenage Mutant Ninja Turtles (USA).nes"
+    ]
+  },
+  "misterfpga": {
+    "core": "_Console/NES_20260823.rbf",
+    "roms": [
+      "games/nes/Teenage Mutant Ninja Turtles (USA).nes"
+    ],
+    "delay": "2",
+    "index": "0",
+    "type": "f"
+  }
+}

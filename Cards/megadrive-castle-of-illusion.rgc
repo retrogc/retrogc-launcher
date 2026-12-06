@@ -1,0 +1,27 @@
+{
+  "name": "Castle of Illusion Starring Mickey Mouse",
+  "description": "This is the first Mickey Mouse game for Sega consoles. In this game the famous Disney character must face the dangers of weird fantasy lands such as an enchanted forest and a toy world. Mickey must rescue his girlfriend Minnie who's been kidnapped by the evil witch Mizrabel.\n\nThe game play follows the traditional 2D hop 'n' bop platform style in both 8-bit and 16-bit versions. Apart from the story and the music, which is the same, all the rest (including controls, moves, stages and, obviously, graphics), are totally different.",
+  "platform": "Megadrive",
+  "year": "1990",
+  "developer": "SEGA",
+  "genre": "Platform",
+  "players": "1",
+  "image": "castle-of-illusion.png",
+  "retroarch": {
+    "version": "1.22.2",
+    "system": "megadrive",
+    "core": "genesis_plus_gx",
+    "roms": [
+      "games/megadrive/Castle of Illusion Starring Mickey Mouse (USA, Europe).md"
+    ]
+  },
+  "misterfpga": {
+    "core": "_Console/MegaDrive_20260603.rbf",
+    "roms": [
+      "games/megadrive/Castle of Illusion Starring Mickey Mouse (USA, Europe).md"
+    ],
+    "delay": "1",
+    "index": "1",
+    "type": "f"
+  }
+}

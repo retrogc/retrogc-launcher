@@ -1,7 +1,7 @@
 {
   "name": "Rick Dangerous",
-  "description": "It is 1945, and fearless adventurer Rick Dangerous crash-lands his plane deep in the South American jungle, right in the territory of the hostile Goolu tribe. His perilous journey then takes him through the tombs of an Egyptian pyramid, a heavily guarded Nazi fortress and finally a futuristic enemy base, where he must stop a plot to attack London. Armed with a pistol with limited bullets, a handful of dynamite sticks and a trusty pole to stun enemies, Rick must make his way across dozens of screens packed with spikes, falling boulders, darts and other deadly traps. Famous for its punishing difficulty and tongue-in-cheek humor, Rick Dangerous rewards patience, memorization and careful use of every resource.",
-  "platform": "AMIGA",
+  "description": "You play Rick Dangerous, an Indiana Jones type who's on a quest to find the lost Coolu Amazon tribe.  However, his plane crashes in the middle of a bunch of crazed Coolus. Hopefully he's up to the challenge of escaping. If he is, he will find himself in the pyramid of Egypt with no easy way past leaders and their minions, and then engulfed in a web of traps in a Nazi base.\n\nRick Dangerous is a platform game across over 100 screens, in which Rick has his gun in one hand, and dynamite sticks in another. You must take a methodical approach to clearing each screen, as there are traps in place which will need memorizing and preempting where possible. Use the dynamite wisely, for enemies you can't get into the purely-horizontal range of your gun.",
+  "platform": "Amiga",
   "year": "1989",
   "developer": "Core Design",
   "genre": "Platform",
@@ -31,4 +31,3 @@
     "type": "f"
   }
 }
-

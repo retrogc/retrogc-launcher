@@ -1,10 +1,10 @@
 {
   "name": "Blazing Star",
-  "description": "Blazing Star is a horizontally scrolling shooter and the follow-up to Pulstar, developed by Yumekobo, a studio founded by former Irem staff. Players choose from six fighter ships, each with its own weapons and pilot, and fight through stages filled with enemy fleets and huge, elaborate bosses. Shots can be charged by holding the fire button to unleash powerful special attacks, and the game rewards fast kills with bonus points. With beautiful pre-rendered graphics, an energetic soundtrack and two-player simultaneous play, it is one of the finest shooters on the Neo Geo.",
-  "platform": "NEOGEO",
+  "description": "The unofficial sequel to Pulstar, Blazing Star is again a horizontal-scrolling shoot-'em-up. One or two players proceed along levels, each with a boss enemy at the end, trying to redeem the humankind. There are six ships to choose from, each with its own pilot (four of them females), weapons and characteristics of movement. Each ship has its own types of shots, but also a standard shot, charged shot (more powerful) and split shot (a charged shot can be parted into more bullets, lowering the power of each bullet while widening the fire range).",
+  "platform": "Neo-Geo",
   "year": "1998",
   "developer": "Yumekobo",
-  "genre": "Shoot 'em up",
+  "genre": "Shoot'em Up",
   "players": "1-2",
   "image": "blazstar.png",
   "retroarch": {

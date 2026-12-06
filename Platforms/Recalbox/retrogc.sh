@@ -250,6 +250,20 @@ find_emulator_launcher() {
 }
 
 # Copies a file only when its size or modification time changed.
+# Where Recalbox expects a BIOS file, from its BIOS list (es_bios.xml lists e.g.
+# path="amiga/bios/kick40063.A600": the Amiga cores read bios/amiga/bios), else the bios folder.
+bios_path() {
+    local name="$1" list rel=""
+    for list in /recalbox/share/system/.emulationstation/es_bios.xml \
+                /recalbox/share_init/system/.emulationstation/es_bios.xml; do
+        [[ -f "$list" ]] || continue
+        rel="$(grep -o 'path="[^"]*"' "$list" | sed 's/^path="//; s/"$//' | tr '|' '\n' \
+            | awk -v n="$name" '$0 !~ /\.\./ { b = $0; sub(/.*\//, "", b); if (b == n) { print; exit } }')"
+        break
+    done
+    echo "$BIOS_DIR/${rel:-$name}"
+}
+
 copy_if_changed() {
     local src="$1" dst="$2"
 
@@ -361,7 +375,9 @@ on_insert() {
                 err "Missing system file: $runtime"
                 return 1
             fi
-            copy_if_changed "$mountpoint/${runtime#/}" "$BIOS_DIR/$(basename "$runtime")" || return 1
+            dest="$(bios_path "$(basename "$runtime")")"
+            mkdir -p "$(dirname "$dest")"
+            copy_if_changed "$mountpoint/${runtime#/}" "$dest" || return 1
         done
     fi
 

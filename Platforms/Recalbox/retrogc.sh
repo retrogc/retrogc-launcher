@@ -264,6 +264,57 @@ bios_path() {
     echo "$BIOS_DIR/${rel:-$name}"
 }
 
+# The arguments EmulationStation gives emulatorlauncher, NUL separated: the pads (-p1index, -p1guid
+# ...; without them configgen sets up no controller) and the video mode (bezels need -ratio and
+# -resolution). GUIDs are SDL2's, which es_input.cfg uses.
+es_launch_args() {
+    "$PYTHON" - "$1" <<'EOF_PY'
+import glob, os, struct, sys
+system = sys.argv[1]
+bits = struct.calcsize("l") * 8
+def caps(path):
+    try: words = open(path).read().split()
+    except OSError: return 0
+    return sum(int(w, 16) << (bits * i) for i, w in enumerate(reversed(words)))
+def has(v, b): return (v >> b) & 1
+out, pads = [], []
+for dev in glob.glob("/sys/class/input/event*"):
+    d = dev + "/device"
+    keys, absb = caps(d + "/capabilities/key"), caps(d + "/capabilities/abs")
+    if not (has(keys, 0x130) or has(keys, 0x120)): continue  # BTN_SOUTH, BTN_JOYSTICK
+    name = open(d + "/name").read().rstrip("\n")
+    ids = [int(open(d + "/id/" + k).read(), 16) for k in ("bustype", "vendor", "product", "version")]
+    crc = 0
+    for c in name.encode():
+        crc ^= c
+        for _ in range(8): crc = (crc >> 1) ^ 0xA001 if crc & 1 else crc >> 1
+    guid = "".join("%02x%02x" % (w & 0xff, w >> 8) for w in (ids[0], crc, ids[1], 0, ids[2], 0, ids[3], 0))
+    buttons = sum(has(keys, k) for k in range(0x120, 0x2ff)) + sum(has(keys, k) for k in range(0x100, 0x120))
+    hats = sum(1 for h in range(4) if has(absb, 0x10 + 2 * h) or has(absb, 0x11 + 2 * h))
+    axes = sum(has(absb, a) for a in range(0x3f) if not 0x10 <= a <= 0x17)
+    node = "/dev/input/" + os.path.basename(dev)
+    phys = ""
+    for link in glob.glob("/dev/input/by-path/*"):
+        if os.path.basename(os.readlink(link)) == os.path.basename(dev):
+            phys = os.path.basename(link).rsplit("-event", 1)[0]
+            break
+    pads.append((int(os.path.basename(dev)[5:]), guid, name, axes, hats, buttons, node, phys))
+for i, p in enumerate(sorted(pads)[:10]):
+    n = "-p%d" % (i + 1)
+    out += [n + "index", str(i), n + "guid", p[1], n + "name", p[2], n + "nbaxes", str(p[3]),
+            n + "nbhats", str(p[4]), n + "nbbuttons", str(p[5]), n + "devicepath", p[6]]
+    if p[7]: out += [n + "physicalpath", p[7]]
+out += ["-ratio", "auto", "-videobackend", "default", "-rotation", "0"]
+try:
+    w, h = open("/sys/class/graphics/fb0/virtual_size").read().strip().split(",")
+    out += ["-resolution", "%sx%s" % (w, h)]
+except (OSError, ValueError): pass
+arcade = ("mame", "fbneo", "neogeo", "naomi", "naomigd", "naomi2", "atomiswave", "daphne", "model3")
+out += ["-systemtype", "arcade" if system in arcade else "console"]
+sys.stdout.write("\0".join(out) + "\0")
+EOF_PY
+}
+
 copy_if_changed() {
     local src="$1" dst="$2"
 
@@ -392,8 +443,10 @@ on_insert() {
         launcher="$(find_emulator_launcher)"
         if [[ -n "$launcher" ]]; then
             log "Launching with Recalbox: system '$system', core '$core'"
+            local es_args=()
+            mapfile -d '' -t es_args < <(es_launch_args "$system")
             if start_game "$PYTHON" "$launcher" \
-                -system "$system" -rom "$romPath" -emulator libretro -core "$core"; then
+                -system "$system" -rom "$romPath" -emulator libretro -core "$core" "${es_args[@]}"; then
                 return 0
             fi
             log "Recalbox launch failed, trying RetroArch directly"
